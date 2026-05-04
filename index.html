@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QR Code Location Sorting System – Case Study</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+
+    <section class="card hero">
+      <p class="eyebrow">Web System Case Study</p>
+      <h1>QR Code Location Sorting System</h1>
+      <p>
+        A lightweight web-based QR system designed to collect scan activity and help sort users by town/location without relying on multiple tracking links.
+      </p>
+
+      <div class="tags">
+        <span>QR System</span>
+        <span>Location Capture</span>
+        <span>Frontend Development</span>
+        <span>UX Design</span>
+      </div>
+    </section>
+
+    <section class="case-layout">
+
+      <div class="content-grid">
+
+        <section class="card">
+          <h3>The Problem</h3>
+          <ul>
+            <li>Creating separate QR codes per town would be time-consuming</li>
+            <li>Tracking links were not preferred for this workflow</li>
+            <li>Manual sorting after scans needed to be easier</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h3>The Solution</h3>
+          <p>
+            A single QR-based web page that asks users for location permission, captures location data when allowed,
+            and provides a fallback option when users continue without location.
+          </p>
+        </section>
+
+        <section class="card wide">
+          <h3>Core Idea</h3>
+          <p>
+            Instead of generating multiple QR codes for different towns, the system uses one QR code and sorts users
+            based on captured location data or submitted scan information. This reduces setup effort and keeps the process manageable.
+          </p>
+
+          <div class="highlight">
+            Goal: Use one QR code while still making post-scan sorting possible.
+          </div>
+        </section>
+
+        <section class="card">
+          <h3>UX Consideration</h3>
+          <p>
+            The location permission prompt was designed to prioritize “Allow Location” while keeping “Continue without location”
+            available as a smaller optional action.
+          </p>
+        </section>
+
+        <section class="card">
+          <h3>Privacy-Aware Flow</h3>
+          <p>
+            Since browser location access cannot be forced, the system respects user permission while providing a fallback
+            path for users who deny access.
+          </p>
+        </section>
+
+        <section class="card wide">
+          <h3>Key Features</h3>
+
+          <div class="feature-grid">
+            <div>📍 Location Permission Prompt</div>
+            <div>🔗 Single QR Code Workflow</div>
+            <div>🧭 Latitude / Longitude Capture</div>
+            <div>🏙️ Town-Based Sorting Concept</div>
+            <div>📱 Mobile-Friendly Interface</div>
+            <div>⚠️ Denied Location Fallback</div>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3>Tech Stack</h3>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Browser Geolocation API</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h3>System Flow</h3>
+          <p>
+            User scans QR → Web page opens → Location prompt appears → System captures location if allowed → User continues with or without location.
+          </p>
+        </section>
+
+        <section class="card wide">
+          <h3>Challenge</h3>
+          <p>
+            A major limitation was that location permission cannot be forced by the website. The system had to be designed around user consent,
+            meaning the fallback flow became an important part of the overall user experience.
+          </p>
+        </section>
+
+        <section class="card">
+          <h3>Outcome</h3>
+          <ul>
+            <li>Reduced need to create multiple QR codes</li>
+            <li>Created a more scalable scan workflow</li>
+            <li>Improved location-based sorting process</li>
+            <li>Introduced practical geolocation handling</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h3>What I Learned</h3>
+          <p>
+            This project strengthened my understanding of browser permissions, geolocation limitations,
+            user consent, and practical UX decisions for real-world web tools.
+          </p>
+        </section>
+
+        <section class="card wide footer">
+          <h3>From QR Code to Web System</h3>
+          <p>
+            This project shows how a simple QR scan can become a functional web-based sorting system through frontend logic,
+            user-centered design, and practical problem-solving.
+          </p>
+        </section>
+
+      </div>
+
+      <aside class="preview-panel card">
+        <h3>System Preview</h3>
+        <p>
+          Preview of the QR Code Location Sorting System interface and permission-based scan flow.
+        </p>
+
+        <img src="qr-system-preview.png" alt="QR Code System Preview" class="preview-img">
+      </aside>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
